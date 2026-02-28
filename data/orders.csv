@@ -1,0 +1,21 @@
+order_id,order_date,customer_id,country,currency,sku,product_name,category,unit_price,quantity,discount_pct,shipping_cost,status
+10001,2026-02-10,C001,NL,EUR,SKU-TSHIRT-001,Basic T-Shirt,Apparel,19.99,2,0,4.95,shipped
+10001,2026-02-10,C001,NL,EUR,SKU-SOCKS-002,Crew Socks (3-pack),Apparel,9.5,1,0,0,shipped
+10002,2026-02-11,C002,DE,EUR,SKU-JEANS-010,Slim Jeans,Apparel,59.9,1,10,6.95,shipped
+10003,2026-02-12,C003,FR,EUR,SKU-SNEAK-021,Everyday Sneakers,Footwear,79,1,0,8.5,processing
+10004,2026-02-13,C004,NL,EUR,SKU-HOODIE-005,Zip Hoodie,Apparel,49,1,5,4.95,shipped
+10005,2026-02-13,C005,BE,EUR,SKU-JACKET-002,Light Jacket,Apparel,89,1,0,7.95,cancelled
+10006,2026-02-14,C006,ES,EUR,SKU-BAG-003,Canvas Tote Bag,Accessories,14.5,3,0,9,shipped
+10007,2026-02-15,C007,NL,EUR,SKU-CAP-007,Baseball Cap,Accessories,18,1,0,4.95,shipped
+10008,2026-02-15,C008,IT,EUR,SKU-TSHIRT-002,Graphic T-Shirt,Apparel,24.99,2,15,10,processing
+10009,2026-02-16,C009,NL,EUR,SKU-SNEAK-022,Running Sneakers,Footwear,99,1,0,4.95,returned
+10010,2026-02-16,C010,PT,EUR,SKU-SCARF-001,Wool Scarf,Accessories,29,1,0,8,shipped
+10011,2026-02-17,C011,NL,EUR,SKU-DRESS-003,Summer Dress,Apparel,64,1,20,4.95,shipped
+10012,2026-02-18,C012,DE,EUR,SKU-BELT-002,Leather Belt,Accessories,34.5,1,0,6.95,processing
+10013,2026-02-19,C013,NL,EUR,SKU-SOCKS-002,Crew Socks (3-pack),Apparel,9.5,2,0,4.95,shipped
+10014,2026-02-20,C014,FR,EUR,SKU-TSHIRT-001,Basic T-Shirt,Apparel,19.99,1,0,8.5,shipped
+10015,2026-02-20,C015,NL,EUR,SKU-HAT-001,Beanie,Accessories,16,1,0,4.95,shipped
+10016,2026-02-21,C016,NL,EUR,SKU-SNEAK-021,Everyday Sneakers,Footwear,79,1,5,4.95,processing
+10017,2026-02-22,C017,IE,EUR,SKU-JEANS-010,Slim Jeans,Apparel,59.9,1,0,12,shipped
+10018,2026-02-23,C018,NL,EUR,SKU-HOODIE-006,Pullover Hoodie,Apparel,45,1,0,4.95,shipped
+10019,2026-02-24,C019,AT,EUR,SKU-SNEAK-022,Running Sneakers,Footwear,99,2,10,11,processing
